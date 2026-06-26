@@ -81,7 +81,7 @@ Interactive tools for visualizing probability and statistics concepts.
 
 ### Biostatistics & Computational Biology
 - [Bioinformatics Data Analysis Portfolio](https://github.com/Mateus-Auza/bioinformatics-data-analysis-portfolio)
-- [Smoking-Associated Gene Expression Analysis](https://github.com/Mateus-Auza/omics-project)
+- [Smoking-Associated Gene Expression Analysis](https://github.com/Mateus-Auza/smoking-airway-gene-expression-gse994)
 - [Ulmus pumila Survival Analysis](https://github.com/Mateus-Auza/survival-analysis-ulmus-pumila)
 
 ---
@@ -92,8 +92,8 @@ Interactive tools for visualizing probability and statistics concepts.
 ---
 
 ### Statistical Modeling & Forecasting
-- [Time Series Analysis in R](https://github.com/Mateus-Auza/time-series-analysis)
-- [Wine Quality Linear Regression](https://github.com/Mateus-Auza/wine-quality-regression)
+- [Time Series Analysis in R](https://github.com/Mateus-Auza/australia-visitors-sarima-analysis)
+- [Wine Quality Linear Regression](https://github.com/Mateus-Auza/wine-quality-linear-regression)
 
 ---
 
@@ -103,7 +103,7 @@ Interactive tools for visualizing probability and statistics concepts.
 ---
 
 ### Interactive Applications
-- [Shiny Statistics Apps](https://github.com/Mateus-Auza/shiny-statistics-app)
+- [Shiny Statistics Apps](https://github.com/Mateus-Auza/shiny-statistics-apps)
 
 ---
 
