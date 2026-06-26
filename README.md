@@ -26,7 +26,6 @@ I enjoy working on challenging problems involving uncertainty, prediction, high-
 ### Languages
 - R
 - Python
-- SQL
 - LaTeX
 
 ### Statistics & Machine Learning
@@ -120,5 +119,5 @@ Currently exploring:
 
 ## Contact
 
-- LinkedIn: YOUR_LINKEDIN
-- Email: YOUR_EMAIL
+- LinkedIn: [mateus-auza-cruz](https://www.linkedin.com/in/mateus-auza-cruz-9a958a395/)
+- Email: auzacruzmt@gmail.com
