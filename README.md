@@ -1,1 +1,124 @@
-# MateusAuza
+# Hi, I'm Mateus Auza Cruz 👋
+
+Master’s student in Statistics at UCLouvain with strong interests in statistical modeling, machine learning, Bayesian inference, biostatistics, and quantitative data analysis.
+
+I enjoy working on challenging problems involving uncertainty, prediction, high-dimensional data, and statistical inference. My work combines mathematical rigor, computational methods, and reproducible research.
+
+---
+
+## About Me
+
+- 🎓 MSc in Statistics — UCLouvain  
+- 🎓 BSc in Mathematics — UCLouvain  
+- 📍 Based in Belgium  
+- 📊 Interested in:
+  - Statistical Modeling
+  - Bayesian Statistics
+  - Machine Learning
+  - Biostatistics
+  - Survival Analysis
+  - Time Series Analysis
+
+---
+
+## Technical Skills
+
+### Languages
+- R
+- Python
+- SQL
+- LaTeX
+
+### Statistics & Machine Learning
+- Regression Modeling
+- Generalized Linear Models (GLM)
+- Bayesian Inference
+- Hierarchical Modeling
+- Survival Analysis
+- Time Series Forecasting
+- Statistical Learning
+- Multivariate Analysis
+- Hypothesis Testing
+- MCMC Methods
+
+### Tools & Libraries
+- R Shiny
+- Quarto
+- JAGS
+- Bioconductor
+- ggplot2
+- tidyverse
+- scikit-learn
+- pandas
+- NumPy
+
+---
+
+## Featured Projects
+
+### Bayesian Hierarchical Modeling of Hospital Visits
+Bayesian hierarchical Poisson regression with custom Metropolis-within-Gibbs MCMC and JAGS validation.
+
+### Motor Insurance Claim Frequency Modeling
+Actuarial claim frequency modeling using GLMs, neural networks, clustering, and explainable AI.
+
+### Survival Analysis of Ulmus pumila Germination
+Comparative survival analysis using Kaplan–Meier, Cox regression, and AFT models.
+
+### Smoking-Associated Gene Expression Analysis (GSE994)
+Transcriptomic re-analysis of smoking-associated airway epithelial gene expression.
+
+### Shiny Statistics Apps
+Interactive tools for visualizing probability and statistics concepts.
+
+---
+
+## Project Categories
+
+### Bayesian Statistics
+- [Bayesian Hierarchical Modeling of Hospital Visits](https://github.com/Mateus-Auza/bayesian-hospital-visits)
+
+---
+
+### Biostatistics & Computational Biology
+- [Bioinformatics Data Analysis Portfolio](https://github.com/Mateus-Auza/bioinformatics-data-analysis-portfolio)
+- [Smoking-Associated Gene Expression Analysis](https://github.com/Mateus-Auza/omics-project)
+- [Ulmus pumila Survival Analysis](https://github.com/Mateus-Auza/survival-analysis-ulmus-pumila)
+
+---
+
+### Actuarial & Risk Modeling
+- [Motor Insurance Claim Frequency Modeling](https://github.com/Mateus-Auza/motor-insurance-claim-frequency-modeling)
+
+---
+
+### Statistical Modeling & Forecasting
+- [Time Series Analysis in R](https://github.com/Mateus-Auza/time-series-analysis)
+- [Wine Quality Linear Regression](https://github.com/Mateus-Auza/wine-quality-regression)
+
+---
+
+### Machine Learning
+- [Student Placement Prediction using SVM](https://github.com/Mateus-Auza/student-placement-prediction-svm)
+
+---
+
+### Interactive Applications
+- [Shiny Statistics Apps](https://github.com/Mateus-Auza/shiny-statistics-app)
+
+---
+
+## Current Focus
+
+Currently exploring:
+- Bayesian modeling
+- Biostatistics
+- Explainable machine learning
+- Advanced predictive modeling
+
+---
+
+## Contact
+
+- LinkedIn: YOUR_LINKEDIN
+- Email: YOUR_EMAIL
