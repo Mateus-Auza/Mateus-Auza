@@ -80,7 +80,7 @@ Interactive tools for visualizing probability and statistics concepts.
 ---
 
 ### Biostatistics & Computational Biology
-- [Bioinformatics Data Analysis Portfolio](https://github.com/Mateus-Auza/bioinformatics-data-analysis-portfolio)
+- [Bioinformatics Data Analysis Portfolio](https://github.com/Mateus-Auza/bioinformatics-analysis-portfolio)
 - [Smoking-Associated Gene Expression Analysis](https://github.com/Mateus-Auza/smoking-airway-gene-expression-gse994)
 - [Ulmus pumila Survival Analysis](https://github.com/Mateus-Auza/survival-analysis-ulmus-pumila)
 
