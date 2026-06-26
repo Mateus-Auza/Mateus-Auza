@@ -75,7 +75,7 @@ Interactive tools for visualizing probability and statistics concepts.
 ## Project Categories
 
 ### Bayesian Statistics
-- [Bayesian Hierarchical Modeling of Hospital Visits](https://github.com/Mateus-Auza/bayesian-hospital-visits)
+- [Bayesian Hierarchical Modeling of Hospital Visits](https://github.com/Mateus-Auza/hierarchical-poisson-hospital-visits)
 
 ---
 
