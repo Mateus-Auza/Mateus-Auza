@@ -110,7 +110,7 @@ Interactive tools for visualizing probability and statistics concepts.
 ## Current Focus
 
 Currently exploring:
-- Bayesian modeling
+- Conformal prediction
 - Biostatistics
 - Explainable machine learning
 - Advanced predictive modeling
