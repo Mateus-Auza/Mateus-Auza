@@ -27,6 +27,8 @@ I enjoy working on challenging problems involving uncertainty, prediction, high-
 - R
 - Python
 - LaTeX
+- Git
+
 
 ### Statistics & Machine Learning
 - Regression Modeling
