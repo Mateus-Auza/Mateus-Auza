@@ -62,7 +62,7 @@ I enjoy working on challenging problems involving uncertainty, prediction, high-
 Bayesian hierarchical Poisson regression with custom Metropolis-within-Gibbs MCMC and JAGS validation.
 
 ### Longitudinal BMI Analysis using Linear Mixed-Effects Models
-Longitudinal analysis of BMI trajectories under three prevention approaches using linear mixed-effects models, random effects, heterogeneous residual variance, and estimated marginal means.
+Analysis of BMI trajectories under three prevention approaches using longitudinal mixed-effects models.
 
 ### Motor Insurance Claim Frequency Modeling
 Actuarial claim frequency modeling using GLMs, neural networks, clustering, and explainable AI.
