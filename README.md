@@ -16,7 +16,6 @@ I enjoy working on challenging problems involving uncertainty, prediction, high-
   - Bayesian Statistics
   - Machine Learning
   - Biostatistics
-  - Survival Analysis
   - Time Series Analysis
 
 ---
@@ -33,8 +32,10 @@ I enjoy working on challenging problems involving uncertainty, prediction, high-
 ### Statistics & Machine Learning
 - Regression Modeling
 - Generalized Linear Models (GLM)
+- Conformal Prediction
 - Bayesian Inference
 - Hierarchical Modeling
+- Longitudinal Data Analysis
 - Survival Analysis
 - Time Series Forecasting
 - Statistical Learning
@@ -60,6 +61,9 @@ I enjoy working on challenging problems involving uncertainty, prediction, high-
 ### Bayesian Hierarchical Modeling of Hospital Visits
 Bayesian hierarchical Poisson regression with custom Metropolis-within-Gibbs MCMC and JAGS validation.
 
+### Longitudinal BMI Analysis using Linear Mixed-Effects Models
+Longitudinal analysis of BMI trajectories under three prevention approaches using linear mixed-effects models, random effects, heterogeneous residual variance, and estimated marginal means.
+
 ### Motor Insurance Claim Frequency Modeling
 Actuarial claim frequency modeling using GLMs, neural networks, clustering, and explainable AI.
 
@@ -76,7 +80,8 @@ Interactive tools for visualizing probability and statistics concepts.
 
 ## Project Categories
 
-### Bayesian Statistics
+### Longitudinal & Hierarchical Modeling
+- [Longitudinal BMI Analysis using Linear Mixed-Effects Models]()
 - [Bayesian Hierarchical Modeling of Hospital Visits](https://github.com/Mateus-Auza/hierarchical-poisson-hospital-visits)
 
 ---
@@ -113,7 +118,6 @@ Interactive tools for visualizing probability and statistics concepts.
 
 Currently exploring:
 - Conformal prediction
-- Biostatistics
 - Explainable machine learning
 - Advanced predictive modeling
 
