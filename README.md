@@ -1,6 +1,6 @@
 # Hi, I'm Mateus Auza Cruz 👋
 
-Master’s student in Statistics at UCLouvain with strong interests in statistical modeling, machine learning, Bayesian inference, biostatistics, and quantitative data analysis.
+Master’s student in Statistics at UCLouvain with a strong interest in statistical modeling, machine learning, and data science. I enjoy working on problems involving prediction, uncertainty, and data-driven decision making.
 
 I enjoy working on challenging problems involving uncertainty, prediction, high-dimensional data, and statistical inference. My work combines mathematical rigor, computational methods, and reproducible research.
 
@@ -13,46 +13,51 @@ I enjoy working on challenging problems involving uncertainty, prediction, high-
 - 📍 Based in Belgium  
 - 📊 Interested in:
   - Statistical Modeling
-  - Bayesian Statistics
   - Machine Learning
-  - Biostatistics
-  - Time Series Analysis
+  - Statistical Learning
+  - Data Science
+  - Predictive Modeling
+  - Uncertainty Quantification
+  - Data Visualization
 
 ---
 
 ## Technical Skills
 
 ### Languages
-- R
 - Python
-- LaTeX
+- R
+- SQL
 - Git
+- LaTeX
 
-
-### Statistics & Machine Learning
-- Regression Modeling
-- Generalized Linear Models (GLM)
-- Conformal Prediction
-- Bayesian Inference
-- Hierarchical Modeling
-- Longitudinal Data Analysis
-- Survival Analysis
-- Time Series Forecasting
+### Data Science & Machine Learning
 - Statistical Learning
-- Multivariate Analysis
-- Hypothesis Testing
-- MCMC Methods
+- Supervised Learning
+- Classification
+- Regression
+- Model Selection
+- Model Evaluation
+- Feature Engineering
+- Deep Learning
+- Conformal Prediction
+- Explainable AI
+
+### Data & Visualization
+- Data Wrangling
+- Data Visualization
+- Information Visualization
+- Exploratory Data Analysis
 
 ### Tools & Libraries
-- R Shiny
-- Quarto
-- JAGS
-- Bioconductor
-- ggplot2
-- tidyverse
-- scikit-learn
 - pandas
 - NumPy
+- scikit-learn
+- TensorFlow
+- tidyverse
+- ggplot2
+- JAGS
+- Quarto
 
 ---
 
@@ -80,47 +85,51 @@ Interactive tools for visualizing probability and statistics concepts.
 
 ## Project Categories
 
-### Longitudinal & Hierarchical Modeling
-- [Longitudinal BMI Analysis using Linear Mixed-Effects Models](https://github.com/Mateus-Auza/longitudinal-bmi-mixed-models)
-- [Bayesian Hierarchical Modeling of Hospital Visits](https://github.com/Mateus-Auza/hierarchical-poisson-hospital-visits)
-
----
-
-### Biostatistics & Computational Biology
-- [Bioinformatics Data Analysis Portfolio](https://github.com/Mateus-Auza/bioinformatics-analysis-portfolio)
-- [Smoking-Associated Gene Expression Analysis](https://github.com/Mateus-Auza/smoking-airway-gene-expression-gse994)
-- [Ulmus pumila Survival Analysis](https://github.com/Mateus-Auza/survival-analysis-ulmus-pumila)
-
----
-
-### Actuarial & Risk Modeling
+### Machine Learning & Predictive Modeling
 - [Motor Insurance Claim Frequency Modeling](https://github.com/Mateus-Auza/motor-insurance-claim-frequency-modeling)
-
----
-
-### Statistical Modeling & Forecasting
-- [Time Series Analysis in R](https://github.com/Mateus-Auza/australia-visitors-sarima-analysis)
-- [Wine Quality Linear Regression](https://github.com/Mateus-Auza/wine-quality-linear-regression)
-
----
-
-### Machine Learning
 - [Student Placement Prediction using SVM](https://github.com/Mateus-Auza/student-placement-prediction-svm)
 
 ---
 
-### Interactive Applications
+### Statistical Modeling & Inference
+- [Bayesian Hierarchical Modeling of Hospital Visits](https://github.com/Mateus-Auza/hierarchical-poisson-hospital-visits)
+- [Longitudinal BMI Analysis using Linear Mixed-Effects Models](https://github.com/Mateus-Auza/longitudinal-bmi-mixed-models)
+- [Ulmus pumila Survival Analysis](https://github.com/Mateus-Auza/survival-analysis-ulmus-pumila)
+
+---
+
+### Data Science & Visualization
 - [Shiny Statistics Apps](https://github.com/Mateus-Auza/shiny-statistics-apps)
+- [Information Visualization projects]
+
+---
+
+### Time Series & Forecasting
+- [Time Series Analysis in R](https://github.com/Mateus-Auza/australia-visitors-sarima-analysis)
+
+---
+
+### Computational Biology
+- [Bioinformatics Data Analysis Portfolio](https://github.com/Mateus-Auza/bioinformatics-analysis-portfolio)
+- [Smoking-Associated Gene Expression Analysis](https://github.com/Mateus-Auza/smoking-airway-gene-expression-gse994)
+
+---
+
+### Uncertainty Quantification
+- [Conformal Prediction Thesis]
 
 ---
 
 ## Current Focus
 
-Currently exploring:
-- Conformal prediction
-- Explainable machine learning
-- Advanced predictive modeling
+Currently working on:
 
+- Statistical machine learning
+- Predictive modeling
+- Uncertainty quantification
+- Deep learning
+- Data visualization
+- Data-driven problem solving
 ---
 
 ## Contact
