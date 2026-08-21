@@ -81,7 +81,7 @@ Interactive tools for visualizing probability and statistics concepts.
 ## Project Categories
 
 ### Longitudinal & Hierarchical Modeling
-- [Longitudinal BMI Analysis using Linear Mixed-Effects Models]()
+- [Longitudinal BMI Analysis using Linear Mixed-Effects Models](https://github.com/Mateus-Auza/longitudinal-bmi-mixed-models)
 - [Bayesian Hierarchical Modeling of Hospital Visits](https://github.com/Mateus-Auza/hierarchical-poisson-hospital-visits)
 
 ---
