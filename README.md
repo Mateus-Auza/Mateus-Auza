@@ -51,7 +51,6 @@ I enjoy working on challenging problems involving prediction, uncertainty quanti
 
 - Neural Networks
 - Transformers
-- Self-Attention Mechanisms
 - Automatic Differentiation
 - Model Training and Evaluation
 
