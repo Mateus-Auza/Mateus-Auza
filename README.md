@@ -90,22 +90,11 @@ I enjoy working on challenging problems involving prediction, uncertainty quanti
 
 Developed a Transformer-based AI agent for the game of Reversi using Julia as part of a collaborative academic project.
 
-- Implemented self-attention, feed-forward neural networks, residual connections, and legal-move masking.
-- Applied automatic differentiation to neural network training.
-- Built a data preprocessing and model training pipeline using over 135,000 board-state examples extracted from historical games.
-- Achieved benchmark win rates of 91% against a random agent and 66% against a greedy agent.
-- Integrated automated testing and continuous integration using GitLab CI.
-
 **Technologies:** Julia, Deep Learning, Transformers, Automatic Differentiation, GitLab CI.
 
 ### Master's Thesis — Conformal Prediction Under Covariate Shift
 
 Investigating the reliability of machine learning predictions under covariate shift, with a focus on predictive uncertainty quantification.
-
-- Comparing Split and Weighted Conformal Prediction across Linear Regression and Random Forest models.
-- Designing Monte Carlo simulations under different levels of covariate shift, calibration sample sizes, and noise structures.
-- Evaluating prediction interval coverage, calibration error, and interval efficiency.
-- Investigating trade-offs between statistical validity and practical usefulness.
 
 **Topics:** Conformal Prediction, Uncertainty Quantification, Distribution Shift, Reliable Machine Learning.
 
@@ -141,7 +130,7 @@ Interactive applications for exploring and visualizing probability distributions
 
 ### Deep Learning & Artificial Intelligence
 
-- Transformer-Based AI for Reversi — Deep Learning from Scratch
+- [Transformer-Based AI for Reversi — Deep Learning from Scratch]
 
 ### Machine Learning & Predictive Modeling
 
