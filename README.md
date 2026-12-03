@@ -41,7 +41,6 @@ I enjoy working on challenging problems involving uncertainty, prediction, high-
 - Feature Engineering
 - Deep Learning
 - Conformal Prediction
-- Explainable AI
 
 ### Data & Visualization
 - Data Wrangling
@@ -56,21 +55,14 @@ I enjoy working on challenging problems involving uncertainty, prediction, high-
 - TensorFlow
 - tidyverse
 - ggplot2
-- JAGS
 - Quarto
 
 ---
 
 ## Featured Projects
 
-### Bayesian Hierarchical Modeling of Hospital Visits
-Bayesian hierarchical Poisson regression with custom Metropolis-within-Gibbs MCMC and JAGS validation.
-
 ### Longitudinal BMI Analysis using Linear Mixed-Effects Models
 Analysis of BMI trajectories under three prevention approaches using longitudinal mixed-effects models.
-
-### Motor Insurance Claim Frequency Modeling
-Actuarial claim frequency modeling using GLMs, neural networks, clustering, and explainable AI.
 
 ### Survival Analysis of Ulmus pumila Germination
 Comparative survival analysis using Kaplan–Meier, Cox regression, and AFT models.
@@ -86,13 +78,11 @@ Interactive tools for visualizing probability and statistics concepts.
 ## Project Categories
 
 ### Machine Learning & Predictive Modeling
-- [Motor Insurance Claim Frequency Modeling](https://github.com/Mateus-Auza/motor-insurance-claim-frequency-modeling)
 - [Student Placement Prediction using SVM](https://github.com/Mateus-Auza/student-placement-prediction-svm)
 
 ---
 
 ### Statistical Modeling & Inference
-- [Bayesian Hierarchical Modeling of Hospital Visits](https://github.com/Mateus-Auza/hierarchical-poisson-hospital-visits)
 - [Longitudinal BMI Analysis using Linear Mixed-Effects Models](https://github.com/Mateus-Auza/longitudinal-bmi-mixed-models)
 - [Ulmus pumila Survival Analysis](https://github.com/Mateus-Auza/survival-analysis-ulmus-pumila)
 
@@ -110,7 +100,6 @@ Interactive tools for visualizing probability and statistics concepts.
 ---
 
 ### Computational Biology
-- [Bioinformatics Data Analysis Portfolio](https://github.com/Mateus-Auza/bioinformatics-analysis-portfolio)
 - [Smoking-Associated Gene Expression Analysis](https://github.com/Mateus-Auza/smoking-airway-gene-expression-gse994)
 
 ---
