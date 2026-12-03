@@ -41,9 +41,7 @@ I enjoy working on challenging problems involving prediction, uncertainty quanti
 - Statistical Learning
 - Model Selection and Evaluation
 - Feature Engineering
-- Bayesian Statistics
 - Time Series Analysis
-- Survival Analysis
 - Conformal Prediction
 - Uncertainty Quantification
 
