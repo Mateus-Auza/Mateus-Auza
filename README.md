@@ -51,12 +51,10 @@ I enjoy working on challenging problems involving prediction, uncertainty quanti
 
 - Neural Networks
 - Transformers
-- Automatic Differentiation
 - Model Training and Evaluation
 
 ### Data & Visualization
 
-- Data Wrangling
 - Exploratory Data Analysis
 - Dimensionality Reduction
 - Information Visualization
@@ -68,7 +66,6 @@ I enjoy working on challenging problems involving prediction, uncertainty quanti
 - pandas
 - scikit-learn
 - TensorFlow
-- tidyverse
 - ggplot2
 - Shiny
 
@@ -77,7 +74,6 @@ I enjoy working on challenging problems involving prediction, uncertainty quanti
 - Git
 - GitHub
 - GitLab CI
-- Automated Testing
 - Quarto
 - LaTeX
 
