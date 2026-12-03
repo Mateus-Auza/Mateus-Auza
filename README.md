@@ -27,7 +27,6 @@ I enjoy working on challenging problems involving uncertainty, prediction, high-
 ### Languages
 - Python
 - R
-- SQL
 - Git
 - LaTeX
 
