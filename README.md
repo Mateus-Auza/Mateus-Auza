@@ -112,12 +112,10 @@ Interactive tools for visualizing probability and statistics concepts.
 
 Currently working on:
 
-- Statistical machine learning
 - Predictive modeling
 - Uncertainty quantification
 - Deep learning
 - Data visualization
-- Data-driven problem solving
 ---
 
 ## Contact
