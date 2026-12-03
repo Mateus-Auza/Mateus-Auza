@@ -77,48 +77,6 @@ I enjoy working on challenging problems involving prediction, uncertainty quanti
 
 ---
 
-## Featured Projects
-
-### Transformer-Based AI for Reversi — Deep Learning from Scratch
-
-Developed a Transformer-based AI agent for the game of Reversi using Julia as part of a collaborative academic project.
-
-**Technologies:** Julia, Deep Learning, Transformers, Automatic Differentiation, GitLab CI.
-
-### Master's Thesis — Conformal Prediction Under Covariate Shift
-
-Investigating the reliability of machine learning predictions under covariate shift, with a focus on predictive uncertainty quantification.
-
-**Topics:** Conformal Prediction, Uncertainty Quantification, Distribution Shift, Reliable Machine Learning.
-
-*Status: Ongoing.*
-
-### Longitudinal BMI Analysis using Linear Mixed-Effects Models
-
-Analysis of longitudinal BMI trajectories under three prevention approaches using linear mixed-effects models.
-
-**Technologies:** R, Mixed-Effects Models, Longitudinal Data Analysis, Statistical Inference.
-
-### Smoking-Associated Gene Expression Analysis (GSE994)
-
-Transcriptomic re-analysis of smoking-associated airway epithelial gene expression using high-dimensional statistical methods.
-
-**Topics:** Computational Biology, High-Dimensional Data Analysis, Statistical Inference.
-
-### Survival Analysis of Ulmus pumila Germination
-
-Comparative survival analysis using Kaplan–Meier estimation, Cox regression, and Accelerated Failure Time models.
-
-**Technologies:** R, Survival Analysis, Statistical Modeling.
-
-### Shiny Statistics Apps
-
-Interactive applications for exploring and visualizing probability distributions and statistical concepts.
-
-**Technologies:** R, Shiny, Interactive Data Visualization.
-
----
-
 ## Project Categories
 
 ### Deep Learning & Artificial Intelligence
