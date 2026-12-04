@@ -42,7 +42,6 @@ I enjoy working on challenging problems involving prediction, uncertainty quanti
 - Model Selection and Evaluation
 - Feature Engineering
 - Time Series Analysis
-- Conformal Prediction
 - Uncertainty Quantification
 
 ### Deep Learning & AI
@@ -54,7 +53,6 @@ I enjoy working on challenging problems involving prediction, uncertainty quanti
 ### Data & Visualization
 
 - Exploratory Data Analysis
-- Dimensionality Reduction
 - Information Visualization
 - Interactive Dashboards
 
@@ -65,7 +63,6 @@ I enjoy working on challenging problems involving prediction, uncertainty quanti
 - scikit-learn
 - TensorFlow
 - ggplot2
-- Shiny
 
 ### Development & Research Tools
 
