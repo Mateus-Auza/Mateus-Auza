@@ -92,7 +92,7 @@ I enjoy working on challenging problems involving prediction, uncertainty quanti
 ### Data Science & Visualization
 
 - [Shiny Statistics Apps](https://github.com/Mateus-Auza/shiny-statistics-apps)
-- Information Visualization Projects
+- [Information Visualization](https://github.com/Mateus-Auza/zebrafish-scrna-analytics)
 
 ### Time Series & Forecasting
 
