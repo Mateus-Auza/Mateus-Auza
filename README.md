@@ -78,7 +78,7 @@ I enjoy working on challenging problems involving prediction, uncertainty quanti
 
 ### Deep Learning & Artificial Intelligence
 
-- [Transformer-Based AI for Reversi — Deep Learning from Scratch]
+- [Transformer-Based AI for Reversi](https://github.com/Mateus-Auza/reversi-transformer-julia)
 
 ### Machine Learning & Predictive Modeling
 
